@@ -1,0 +1,505 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for src/abap/5_syntax/_substring_parameter.ts</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../../prettify.css" />
+    <link rel="stylesheet" href="../../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../../index.html">All files</a> / <a href="index.html">src/abap/5_syntax</a> _substring_parameter.ts</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>140/140</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">98.96% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>96/97</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>10/10</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>140/140</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line high'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a>
+<a name='L95'></a><a href='#L95'>95</a>
+<a name='L96'></a><a href='#L96'>96</a>
+<a name='L97'></a><a href='#L97'>97</a>
+<a name='L98'></a><a href='#L98'>98</a>
+<a name='L99'></a><a href='#L99'>99</a>
+<a name='L100'></a><a href='#L100'>100</a>
+<a name='L101'></a><a href='#L101'>101</a>
+<a name='L102'></a><a href='#L102'>102</a>
+<a name='L103'></a><a href='#L103'>103</a>
+<a name='L104'></a><a href='#L104'>104</a>
+<a name='L105'></a><a href='#L105'>105</a>
+<a name='L106'></a><a href='#L106'>106</a>
+<a name='L107'></a><a href='#L107'>107</a>
+<a name='L108'></a><a href='#L108'>108</a>
+<a name='L109'></a><a href='#L109'>109</a>
+<a name='L110'></a><a href='#L110'>110</a>
+<a name='L111'></a><a href='#L111'>111</a>
+<a name='L112'></a><a href='#L112'>112</a>
+<a name='L113'></a><a href='#L113'>113</a>
+<a name='L114'></a><a href='#L114'>114</a>
+<a name='L115'></a><a href='#L115'>115</a>
+<a name='L116'></a><a href='#L116'>116</a>
+<a name='L117'></a><a href='#L117'>117</a>
+<a name='L118'></a><a href='#L118'>118</a>
+<a name='L119'></a><a href='#L119'>119</a>
+<a name='L120'></a><a href='#L120'>120</a>
+<a name='L121'></a><a href='#L121'>121</a>
+<a name='L122'></a><a href='#L122'>122</a>
+<a name='L123'></a><a href='#L123'>123</a>
+<a name='L124'></a><a href='#L124'>124</a>
+<a name='L125'></a><a href='#L125'>125</a>
+<a name='L126'></a><a href='#L126'>126</a>
+<a name='L127'></a><a href='#L127'>127</a>
+<a name='L128'></a><a href='#L128'>128</a>
+<a name='L129'></a><a href='#L129'>129</a>
+<a name='L130'></a><a href='#L130'>130</a>
+<a name='L131'></a><a href='#L131'>131</a>
+<a name='L132'></a><a href='#L132'>132</a>
+<a name='L133'></a><a href='#L133'>133</a>
+<a name='L134'></a><a href='#L134'>134</a>
+<a name='L135'></a><a href='#L135'>135</a>
+<a name='L136'></a><a href='#L136'>136</a>
+<a name='L137'></a><a href='#L137'>137</a>
+<a name='L138'></a><a href='#L138'>138</a>
+<a name='L139'></a><a href='#L139'>139</a>
+<a name='L140'></a><a href='#L140'>140</a>
+<a name='L141'></a><a href='#L141'>141</a></td><td class="line-coverage quiet"><span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">2404x</span>
+<span class="cline-any cline-yes">2404x</span>
+<span class="cline-any cline-yes">2404x</span>
+<span class="cline-any cline-yes">2404x</span>
+<span class="cline-any cline-yes">2404x</span>
+<span class="cline-any cline-yes">2404x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1819x</span>
+<span class="cline-any cline-yes">1819x</span>
+<span class="cline-any cline-yes">1819x</span>
+<span class="cline-any cline-yes">1819x</span>
+<span class="cline-any cline-yes">1819x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">2664x</span>
+<span class="cline-any cline-yes">2664x</span>
+<span class="cline-any cline-yes">2664x</span>
+<span class="cline-any cline-yes">2664x</span>
+<span class="cline-any cline-yes">2664x</span>
+<span class="cline-any cline-yes">1176x</span>
+<span class="cline-any cline-yes">1176x</span>
+<span class="cline-any cline-yes">1488x</span>
+<span class="cline-any cline-yes">2664x</span>
+<span class="cline-any cline-yes">2664x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1342x</span>
+<span class="cline-any cline-yes">1342x</span>
+<span class="cline-any cline-yes">1342x</span>
+<span class="cline-any cline-yes">1342x</span>
+<span class="cline-any cline-yes">1342x</span>
+<span class="cline-any cline-yes">1342x</span>
+<span class="cline-any cline-yes">1342x</span>
+<span class="cline-any cline-yes">106x</span>
+<span class="cline-any cline-yes">106x</span>
+<span class="cline-any cline-yes">1236x</span>
+<span class="cline-any cline-yes">1236x</span>
+<span class="cline-any cline-yes">1236x</span>
+<span class="cline-any cline-yes">1342x</span>
+<span class="cline-any cline-yes">217x</span>
+<span class="cline-any cline-yes">217x</span>
+<span class="cline-any cline-yes">217x</span>
+<span class="cline-any cline-yes">217x</span>
+<span class="cline-any cline-yes">217x</span>
+<span class="cline-any cline-yes">1342x</span>
+<span class="cline-any cline-yes">38x</span>
+<span class="cline-any cline-yes">1019x</span>
+<span class="cline-any cline-yes">981x</span>
+<span class="cline-any cline-yes">668x</span>
+<span class="cline-any cline-yes">668x</span>
+<span class="cline-any cline-yes">668x</span>
+<span class="cline-any cline-yes">668x</span>
+<span class="cline-any cline-yes">668x</span>
+<span class="cline-any cline-yes">313x</span>
+<span class="cline-any cline-yes">1342x</span>
+<span class="cline-any cline-yes">1342x</span>
+<span class="cline-any cline-yes">1342x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">74x</span>
+<span class="cline-any cline-yes">74x</span>
+<span class="cline-any cline-yes">30x</span>
+<span class="cline-any cline-yes">30x</span>
+<span class="cline-any cline-yes">44x</span>
+<span class="cline-any cline-yes">74x</span>
+<span class="cline-any cline-yes">74x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">129x</span>
+<span class="cline-any cline-yes">129x</span>
+<span class="cline-any cline-yes">129x</span>
+<span class="cline-any cline-yes">129x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">2664x</span>
+<span class="cline-any cline-yes">2664x</span>
+<span class="cline-any cline-yes">168x</span>
+<span class="cline-any cline-yes">2664x</span>
+<span class="cline-any cline-yes">38x</span>
+<span class="cline-any cline-yes">2496x</span>
+<span class="cline-any cline-yes">168x</span>
+<span class="cline-any cline-yes">2458x</span>
+<span class="cline-any cline-yes">994x</span>
+<span class="cline-any cline-yes">994x</span>
+<span class="cline-any cline-yes">1296x</span>
+<span class="cline-any cline-yes">1296x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1368x</span>
+<span class="cline-any cline-yes">1368x</span>
+<span class="cline-any cline-yes">1368x</span>
+<span class="cline-any cline-yes">1368x</span>
+<span class="cline-any cline-yes">1368x</span>
+<span class="cline-any cline-yes">1368x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1488x</span>
+<span class="cline-any cline-yes">1488x</span>
+<span class="cline-any cline-yes">1488x</span>
+<span class="cline-any cline-yes">228x</span>
+<span class="cline-any cline-yes">228x</span>
+<span class="cline-any cline-yes">1260x</span>
+<span class="cline-any cline-yes">1260x</span>
+<span class="cline-any cline-yes">1488x</span>
+<span class="cline-any cline-yes">1488x</span>
+<span class="cline-any cline-yes">1488x</span>
+<span class="cline-any cline-yes">1488x</span>
+<span class="cline-any cline-yes">1488x</span>
+<span class="cline-any cline-yes">1488x</span>
+<span class="cline-any cline-yes">1488x</span>
+<span class="cline-any cline-yes">1488x</span>
+<span class="cline-any cline-yes">1488x</span>
+<span class="cline-any cline-yes">1488x</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">import * as Expressions from "../2_statements/expressions";
+import {ExpressionNode} from "../nodes";
+import {AnyType, CGenericType, CharacterType, CLikeType, CSequenceType, DataType, DateType, HexType, NGenericType, NumericType,
+  SimpleType, StringType, StructureType, TableType, TimeType, UnknownType, VoidType, XGenericType, XSequenceType,
+  XStringType} from "../types/basic";
+import {AbstractType} from "../types/basic/_abstract_type";
+import {IdentifierMeta} from "../types/_typed_identifier";
+import {characterLikeLength, characterStartLength} from "./_character_start";
+import {SyntaxInput} from "./_syntax_input";
+import {TypeUtils} from "./_type_utils";
+import {FieldChain} from "./expressions/field_chain";
+import {FieldLength} from "./expressions/field_length";
+import {FieldOffset} from "./expressions/field_offset";
+import {Target} from "./expressions/target";
+&nbsp;
+/** a substring as actual parameter: the type of the whole field, and the length of the substring, undefined if it is only
+ * known at runtime */
+export type Substring = {field: AbstractType, length: number | undefined};
+&nbsp;
+/** true if the actual parameter fits the typing of an IMPORTING parameter: a substring is compared as in isSubstringCompatible,
+ * any other source by its type. Call after the syntax of the source has run, which gives the sourceType */
+export function isSourceCompatible(source: ExpressionNode, sourceType: AbstractType | undefined,
+                                   parameter: AbstractType | undefined, input: SyntaxInput): boolean {
+  const chain = source.getChildren().length === 1 ? source.findDirectExpression(Expressions.FieldChain) : undefined;
+  const substring = chain === undefined ? undefined : isSubstringCompatible(parameter, chain, input);
+  return substring ?? new TypeUtils(input.scope).isAssignableStrict(sourceType, parameter, source);
+}
+&nbsp;
+/** The substring "txt+2(3)" passed to a parameter of a method, given as a Target or a FieldChain, has to have the type and the length
+ * of the parameter, or fit its generic type. A substring whose length is only known at runtime, "txt+2(len)", fits every
+ * length. Returns undefined if the node is the whole field, or if the type of the field is not c, n, d, t or x, or a
+ * structure starting with such fields: then the type of the node decides. Call after the syntax of the node has run */
+export function isSubstringCompatible(parameter: AbstractType | undefined, node: ExpressionNode,
+                                      input: SyntaxInput): boolean | undefined {
+  const substring = findSubstring(node, input);
+  return substring === undefined ? undefined : fitsParameter(substring, parameter);
+}
+&nbsp;
+/** The substring a Target or a FieldChain stands for, undefined in the cases described at isSubstringCompatible. Constants and
+ * field symbols are looked up, so call it in the scope of the statement, after the syntax of the node has run */
+export function findSubstring(node: ExpressionNode, input: SyntaxInput): Substring | undefined {
+  const type = node.get() instanceof Expressions.FieldChain ? FieldChain.fieldOfSubstring(node) : Target.fieldOfSubstring(node);
+  const field = type instanceof TableType &amp;&amp; type.isWithHeader() ? type.getRowType() : type;
+  const fieldLength = lengthOf(field);
+  if (field === undefined || (fieldLength === undefined &amp;&amp; isGenericLength(field) === false)) {
+    return undefined;
+  }
+  const {length, whole} = extentOf(node, field, fieldLength, input);
+  return whole ? undefined : {field, length};
+}
+&nbsp;
+/** true if the substring has the type and the length of the parameter, or fits its generic type */
+export function fitsParameter({field, length}: Substring, parameter: AbstractType | undefined): boolean {
+  if (parameter === undefined
+      || parameter instanceof VoidType
+      || parameter instanceof UnknownType
+      || parameter instanceof AnyType
+      || parameter instanceof DataType
+      || parameter instanceof SimpleType) {
+    return true;
+  }
+&nbsp;
+  const fits = (type: {getLength(): number}) =&gt; length === undefined || length === type.getLength();
+&nbsp;
+  if (field instanceof HexType || field instanceof XGenericType || field instanceof XSequenceType) {
+    return (parameter instanceof HexType &amp;&amp; fits(parameter))
+      || parameter instanceof XGenericType
+      || parameter instanceof XSequenceType
+      // "&lt;xseq&gt;+1(2)" can be a part of an xstring
+      || (field instanceof XSequenceType &amp;&amp; parameter instanceof XStringType);
+  } else if (parameter instanceof CLikeType) {
+    return true;
+  } else if (field instanceof CharacterType || field instanceof CGenericType || field instanceof CSequenceType
+      || field instanceof StructureType) {
+    return (parameter instanceof CharacterType &amp;&amp; fits(parameter))
+      || parameter instanceof CGenericType
+      || parameter instanceof CSequenceType
+      || (field instanceof CSequenceType &amp;&amp; parameter instanceof StringType);
+  }
+  // a part of a date, time or numeric text field has type n
+  return (parameter instanceof NumericType &amp;&amp; fits(parameter))
+    || parameter instanceof NGenericType;
+}
+&nbsp;
+/** true if the substring fits a parameter of a FORM typed with STRUCTURE: it has to be character-like and to cover the structure,
+ * which has to be purely character-like. If the length is only known at runtime, it is checked at runtime */
+export function fitsStructureTyping({field, length}: Substring, parameter: AbstractType): boolean {
+  if (length === undefined || !(parameter instanceof StructureType) || parameter.containsVoid()) {
+    return true;
+  }
+  const needed = characterLikeLength(parameter);
+  return !(field instanceof HexType) &amp;&amp; needed !== undefined &amp;&amp; length &gt;= needed;
+}
+&nbsp;
+function isGenericLength(field: AbstractType): boolean {
+  return field instanceof CGenericType || field instanceof NGenericType || field instanceof XGenericType
+    || field instanceof CSequenceType || field instanceof XSequenceType;
+}
+&nbsp;
+/** the length of the field an offset or length can access */
+function lengthOf(field: AbstractType | undefined): number | undefined {
+  if (field instanceof DateType) {
+    return 8;
+  } else if (field instanceof TimeType) {
+    return 6;
+  } else if (field instanceof StructureType) {
+    return characterLikeLength(field) ?? characterStartLength(field);
+  } else if (field instanceof CharacterType || field instanceof NumericType || field instanceof HexType) {
+    return field.getLength();
+  }
+  return undefined;
+}
+&nbsp;
+/** "&lt;c&gt;+1(3)" with "FIELD-SYMBOLS &lt;c&gt; TYPE c.", the substring is generic too, also with a static length */
+function hasGenericLength(node: ExpressionNode, input: SyntaxInput): boolean {
+  const symbol = node.findDirectExpression(Expressions.TargetFieldSymbol)
+    ?? node.findDirectExpression(Expressions.SourceFieldSymbol);
+  return symbol !== undefined
+    &amp;&amp; input.scope.findVariable(symbol.concatTokens())<span class="branch-0 cbranch-no" title="branch not covered" >?.g</span>etMeta().includes(IdentifierMeta.GenericLength) === true;
+}
+&nbsp;
+/** length: undefined if it is only known at runtime, whole: a date, time or structure which is taken completely, "dat(8)",
+ * keeps its type */
+function extentOf(node: ExpressionNode, field: AbstractType, fieldLength: number | undefined,
+                  input: SyntaxInput): {length: number | undefined, whole: boolean} {
+  if (field instanceof CSequenceType || field instanceof XSequenceType || hasGenericLength(node, input)) {
+    return {length: undefined, whole: false};
+  }
+  const offsetNode = node.findDirectExpression(Expressions.FieldOffset);
+  const lengthNode = node.findDirectExpression(Expressions.FieldLength);
+  const offset = offsetNode === undefined ? 0 : FieldOffset.value(offsetNode, input);
+  const isRest = lengthNode === undefined || FieldLength.isFull(lengthNode);
+  const rest = offset === undefined || fieldLength === undefined ? undefined : fieldLength - offset;
+  const length = isRest ? rest : FieldLength.value(lengthNode, input);
+&nbsp;
+  // a length can take the whole character-like initial part of a structure, but not the whole structure
+  const keepsType = field instanceof DateType || field instanceof TimeType
+    || (field instanceof StructureType &amp;&amp; (isRest || characterLikeLength(field) !== undefined));
+  return {length, whole: keepsType &amp;&amp; offset === 0 &amp;&amp; length === fieldLength};
+}
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-26T13:19:18.288Z
+            </div>
+        <script src="../../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../../sorter.js"></script>
+        <script src="../../../block-navigation.js"></script>
+    </body>
+</html>
+    
